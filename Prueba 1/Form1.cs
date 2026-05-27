@@ -11,5 +11,10 @@ namespace Prueba_1
         {
             MessageBox.Show("Es la pantalla principal");
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
