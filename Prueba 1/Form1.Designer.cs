@@ -36,7 +36,7 @@
             // button1
             // 
             button1.Font = new Font("Segoe UI", 25.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Location = new Point(181, 277);
+            button1.Location = new Point(175, 301);
             button1.Name = "button1";
             button1.Size = new Size(399, 117);
             button1.TabIndex = 0;
@@ -47,9 +47,9 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.WhatsApp_Image_2026_05_28_at_3_48_21_PM;
-            pictureBox1.Location = new Point(144, 12);
+            pictureBox1.Location = new Point(280, 31);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(527, 248);
+            pictureBox1.Size = new Size(194, 218);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 1;
             pictureBox1.TabStop = false;
